@@ -1,7 +1,7 @@
 url: $SECRET_CALENDAR_HOST
-status: up
+status: down
 code: 200
 responseTime: 0
-lastUpdated: 2026-12-06T03:39:58.029Z
+lastUpdated: 2026-12-06T20:48:39.162Z
 startTime: 2026-09-08T09:13:02.081Z
 generator: Upptime <https://github.com/upptime/upptime>
